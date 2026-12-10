@@ -13,6 +13,44 @@ The application was developed using Java and Android Studio, with an emphasis on
 
 [Visit the TripTrack Website and Download the Application](https://shawn-sanchez96.github.io/triptrack/)
 
+## Application Screenshots
+
+### Application Interface
+
+<p align="center">
+  <img src="screenshots/home.jpeg" width="30%" alt="TripTrack Home Screen">
+  <img src="screenshots/vacation-search.png" width="30%" alt="Vacation Search">
+  <img src="screenshots/vacation-details.png" width="30%" alt="Vacation Details">
+</p>
+
+<p align="center">
+  <b>Home Screen | Vacation Search | Vacation Details</b>
+</p>
+
+### Travel Management and Reporting
+
+<p align="center">
+  <img src="screenshots/add-vacation.png" width="30%" alt="Create Vacation">
+  <img src="screenshots/add-excursion.png" width="30%" alt="Create Excursion">
+  <img src="screenshots/excursion-report.png" width="30%" alt="Excursion Summary Report">
+</p>
+
+<p align="center">
+  <b>Create Vacation | Create Excursion | Dynamic Reporting</b>
+</p>
+
+### Alerts, Sharing and Data Integrity
+
+<p align="center">
+  <img src="screenshots/vacation-alerts.png" width="30%" alt="Vacation Alerts">
+  <img src="screenshots/vacation-sharing.png" width="30%" alt="Native Android Sharing">
+  <img src="screenshots/deletion-validation.png" width="30%" alt="Deletion Validation">
+</p>
+
+<p align="center">
+  <b>Scheduled Alerts | Native Sharing | Deletion Validation</b>
+</p>
+
 ## Key Features
 
 - **Vacation Management:** Create, view, update, delete, and search vacation records.
