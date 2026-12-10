@@ -1,0 +1,32 @@
+<resources>
+
+    <!-- Base TripTrack application theme -->
+    <style name="Base.Theme.VacationScheduler" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Brand colors -->
+        <item name="colorPrimary">@color/triptrack_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/triptrack_aqua</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Application surfaces -->
+        <item name="android:colorBackground">@color/triptrack_background</item>
+        <item name="colorSurface">@color/triptrack_surface</item>
+        <item name="colorOnSurface">@color/triptrack_text_primary</item>
+
+        <!-- Error / destructive actions -->
+        <item name="colorError">@color/triptrack_error</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/triptrack_background</item>
+        <item name="android:navigationBarColor">@color/triptrack_background</item>
+
+        <!-- Dark icons -->
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <style name="Theme.VacationScheduler" parent="Base.Theme.VacationScheduler" />
+
+</resources>

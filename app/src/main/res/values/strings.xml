@@ -1,0 +1,99 @@
+<resources>
+
+    <!-- Application -->
+    <string name="app_name">TripTrack</string>
+
+
+    <!-- Home Screen -->
+    <string name="home_tagline">Your trips, organized.</string>
+    <string name="track_your_trips">Track your trips</string>
+    <string name="travel_reports">Travel Reports</string>
+    <string name="view">View</string>
+
+    <string name="my_vacations_description">View and manage your upcoming trips</string>
+
+    <string name="vacation_summary">Vacation Summary</string>
+    <string name="vacation_summary_description">Review all saved vacation details</string>
+
+    <string name="excursion_summary">Excursion Summary</string>
+    <string name="excursion_report_description">Review activities across your trips</string>
+
+
+    <!-- Vacation List -->
+    <string name="my_vacations">My Vacations</string>
+    <string name="vacation_list_subtitle">Plan, search, and manage your trips.</string>
+    <string name="search_vacations_hint">Search by vacation or hotel</string>
+    <string name="view_vacations">View Vacations</string>
+    <string name="add_vacation">Add Vacation</string>
+
+
+    <!-- Vacation Details -->
+    <string name="vacation_details">Vacation Details</string>
+    <string name="vacation_details_subtitle">Plan and manage your trip.</string>
+
+    <string name="trip_information">Trip Information</string>
+    <string name="vacation_title">Vacation Title</string>
+    <string name="hotel">Hotel or Place of Stay</string>
+
+    <string name="travel_dates">Travel Dates</string>
+    <string name="start_date">Start Date (MM/dd/yyyy)</string>
+    <string name="end_date">End Date (MM/dd/yyyy)</string>
+
+    <string name="save_vacation">Save Vacation</string>
+
+    <string name="trip_actions">Trip Actions</string>
+    <string name="set_alerts">Set Alerts</string>
+    <string name="share_vacation">Share Vacation</string>
+
+    <string name="associated_excursions">Associated Excursions</string>
+    <string name="add_excursion">Add Excursion</string>
+
+    <string name="delete_vacation">Delete Vacation</string>
+
+
+    <!-- Excursion Details -->
+    <string name="excursion_details">Excursion Details</string>
+    <string name="excursion_details_subtitle">Manage your trip activity.</string>
+
+    <string name="excursion_information">Excursion Information</string>
+    <string name="excursion_title">Excursion Title</string>
+    <string name="excursion_date">Excursion Date</string>
+
+    <string name="save_excursion">Save Excursion</string>
+
+    <string name="excursion_actions">Excursion Actions</string>
+    <string name="set_excursion_alert">Set Alert</string>
+    <string name="delete_excursion">Delete Excursion</string>
+
+
+    <!-- Vacation Report -->
+    <string name="vacation_summary_report">Vacation Summary Report</string>
+    <string name="view_vacation_report">View Vacation Report</string>
+    <string name="vacation_report_description">Review your stored vacation plans</string>
+
+    <string name="report_vacation">Vacation</string>
+    <string name="report_hotel">Hotel</string>
+    <string name="report_start">Start</string>
+    <string name="report_end">End</string>
+
+
+    <!-- Excursion Report -->
+    <string name="excursion_summary_report">Excursion Summary Report</string>
+    <string name="view_excursion_report">View Excursion Report</string>
+
+    <string name="report_excursion">Excursion</string>
+    <string name="report_date">Date</string>
+
+
+    <!-- Shared Report Strings -->
+    <string name="report_generated">Generated: %1$s</string>
+
+
+    <!-- Accessibility -->
+    <string name="vacation_icon_description">Vacation</string>
+    <string name="excursion_icon_description">Excursion</string>
+    <string name="destination_image_description">Travel destination</string>
+    <string name="vacation_report_icon_description">Vacation report icon</string>
+    <string name="excursion_report_icon_description">Excursion report icon</string>
+
+</resources>

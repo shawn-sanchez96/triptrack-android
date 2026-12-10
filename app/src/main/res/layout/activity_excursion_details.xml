@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/triptrack_background"
+    android:fillViewport="true"
+    tools:context=".ExcursionDetailsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="32dp">
+
+        <!-- Header -->
+
+        <TextView
+            android:id="@+id/excursionDetailsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/excursion_details"
+            android:textColor="@color/triptrack_navy"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/excursion_details_subtitle"
+            android:textColor="@color/triptrack_text_secondary"
+            android:textSize="14sp" />
+
+        <!-- Excursion Information -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/excursion_information"
+            android:textColor="@color/triptrack_text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:boxBackgroundColor="@color/triptrack_surface"
+            app:boxCornerRadiusBottomEnd="16dp"
+            app:boxCornerRadiusBottomStart="16dp"
+            app:boxCornerRadiusTopEnd="16dp"
+            app:boxCornerRadiusTopStart="16dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/excursionTitleEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/excursion_title"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:textColor="@color/triptrack_text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:boxBackgroundColor="@color/triptrack_surface"
+            app:boxCornerRadiusBottomEnd="16dp"
+            app:boxCornerRadiusBottomStart="16dp"
+            app:boxCornerRadiusTopEnd="16dp"
+            app:boxCornerRadiusTopStart="16dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/excursionDateEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/excursion_date"
+                android:importantForAutofill="no"
+                android:inputType="date"
+                android:textColor="@color/triptrack_text_primary" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Primary Action -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveExcursionButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="@string/save_excursion"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:backgroundTint="@color/triptrack_blue"
+            app:cornerRadius="16dp" />
+
+        <!-- Excursion Actions -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/excursion_actions"
+            android:textColor="@color/triptrack_text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/setExcursionAlertButton"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/set_excursion_alert"
+            android:textAllCaps="false"
+            android:textColor="@color/triptrack_blue"
+            app:cornerRadius="14dp"
+            app:strokeColor="@color/triptrack_blue" />
+
+        <!-- Destructive Action -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/deleteExcursionButton"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="28dp"
+            android:text="@string/delete_excursion"
+            android:textAllCaps="false"
+            android:textColor="@color/triptrack_error"
+            app:cornerRadius="14dp"
+            app:strokeColor="@color/triptrack_error" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

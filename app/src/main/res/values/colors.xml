@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- TripTrack Brand Colors -->
+    <color name="triptrack_navy">#16324F</color>
+    <color name="triptrack_blue">#2878E3</color>
+    <color name="triptrack_light_blue">#E8F2FF</color>
+    <color name="triptrack_aqua">#38BFC3</color>
+
+    <!-- TripTrack Surface Colors -->
+    <color name="triptrack_background">#F6F8FB</color>
+    <color name="triptrack_surface">#FFFFFF</color>
+
+    <!-- TripTrack Text Colors -->
+    <color name="triptrack_text_primary">#17212B</color>
+    <color name="triptrack_text_secondary">#667085</color>
+
+    <!-- TripTrack Action Colors -->
+    <color name="triptrack_error">#B42318</color>
+</resources>
