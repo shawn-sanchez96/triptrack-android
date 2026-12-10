@@ -18,7 +18,7 @@ The application was developed using Java and Android Studio, with an emphasis on
 ### Application Interface
 
 <p align="center">
-  <img src="screenshots/home.jpeg" width="30%" alt="TripTrack Home Screen">
+  <img src="screenshots/home.png" width="30%" alt="TripTrack Home Screen">
   <img src="screenshots/vacation-search.png" width="30%" alt="Vacation Search">
   <img src="screenshots/vacation-details.png" width="30%" alt="Vacation Details">
 </p>
